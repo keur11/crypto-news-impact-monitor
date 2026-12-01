@@ -1,0 +1,17 @@
+{
+  "computedAt": "2026-12-01T22:53:10.736Z",
+  "n": 0,
+  "nCalibratedExAnte": 0,
+  "spearman": null,
+  "currentWeights": {
+    "T": 0.3,
+    "C": 0.2,
+    "Q": 0.1,
+    "S": 0.15,
+    "A": 0.25
+  },
+  "minConfirmed": 50,
+  "proposal": null,
+  "note": "Predlog se ne uveljavi samodejno. Uteži v config.json spremeni ročno po pregledu.",
+  "reason": "potrjenih dogodkov 0 < 50; predlog uteži ni izračunan"
+}
